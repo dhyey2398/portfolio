@@ -1,5 +1,5 @@
 // Assistant server: keeps your API key private and lets the assistant think with a live AI model.
-// It also serves the files in ./site, so your portfolio and the assistant can run together.
+// It also serves the website files next to it, so your portfolio and the assistant can run together.
 //
 //   npm install
 //   ANTHROPIC_API_KEY=... npm start      then open http://localhost:3000
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const SITE = path.join(here, 'site');
+const PAGES = new Set(['index.html', 'style.css', 'app.js', 'data.js', 'patch.js', 'resume.pdf', 'site/index.html']); // only these files and img/ are public
 const PORT = Number(process.env.PORT) || 3000;
 const MODEL = process.env.ASSISTANT_MODEL || 'claude-opus-5-6';
 const NAME = process.env.ASSISTANT_NAME || 'Patch';
@@ -107,8 +107,8 @@ async function file(req, res, url) {
   let name;
   try { name = decodeURIComponent(url.pathname); } catch { return plain(res, 400, 'Bad address.'); }
   if (name.endsWith('/')) name += 'index.html';
-  const full = path.resolve(SITE, `.${name}`);
-  if (!full.startsWith(SITE + path.sep) || name.includes('/.')) return plain(res, 404, 'Not found.');
+  const full = path.resolve(here, `.${name}`), rel = path.relative(here, full).split(path.sep).join('/');
+  if (!(PAGES.has(rel) || /^img\/[\w-]+\.\w+$/.test(rel))) return plain(res, 404, 'Not found.');
   try { const data = await readFile(full); res.writeHead(200, { 'content-type': TYPES[path.extname(full).toLowerCase()] || 'application/octet-stream' }); res.end(data); } catch { plain(res, 404, 'Not found.'); }
 }
 http.createServer((req, res) => {

@@ -1,0 +1,113 @@
+Name: Dhyey Patel
+Headline: Senior React Native Developer | AI Engineer Certified
+Job: Senior React Native Developer, 6 years of professional experience
+Lives in: Ahmedabad, Gujarat, India
+Email: dhyeypatel23@gmail.com
+LinkedIn: https://www.linkedin.com/in/dhyey-patel-74689a147 (there is a LinkedIn button in the contact section)
+The visitor can also open his full resume by clicking the roll that Patch carries, and read every project on the projects page.
+
+Senior React Native Developer with 6 years of professional experience building and shipping production-grade iOS and Android applications to the App Store and Play Store. Strong expertise in React Native (New Architecture), TypeScript, Redux Toolkit, Redux-Saga, React Navigation, REST APIs, Firebase, real-time WebSockets (Socket.IO), BLE/IoT, maps, payments and subscriptions, push notifications, always-on background location and native modules in Swift and Kotlin. Experienced in end-to-end feature delivery, React Native upgrades and native build fixes, multi-environment releases, production monitoring, and AI-assisted development, including building an AI-powered security scanning and test-automation desktop tool.
+
+Experience:
+SoftwareCo, React Native Developer (SDE 2), March 2022 to present
+Dasinfomedia Pvt. Ltd., Python + React Native Developer, Jan 2020 to May 2021
+Way To Web, Software Development Intern, May 2018 to Dec 2018
+
+Certificate: The AI Engineer Course 2026: Complete AI Engineer Bootcamp, a certificate of completion from Udemy (365 Careers), December 23, 2026, 30 hours. It is a course certificate, not a job as an AI engineer.
+AI skills: Artificial Intelligence (AI), AI Engineering, Generative AI, Large Language Models (LLMs), Prompt Engineering, Machine Learning, Deep Learning, Natural Language Processing (NLP), Python Programming, AI Application Development, Retrieval-Augmented Generation (RAG), AI Agents, LangChain, OpenAI API, Vector Databases
+Skills:
+Mobile: React Native 0.86 (New Architecture), React 19, TypeScript, JavaScript, React Navigation 7, Reanimated 4, Android, iOS
+Native: Swift and Kotlin native modules, Android foreground services, headless JS, Xcode, Gradle, patch-package
+State: Redux Toolkit, Redux-Saga, redux-injectors
+Backend and API: REST, apisauce, Axios, Laravel, WordPress, Python/Django, Node.js
+Cloud: Firebase (FCM, Crashlytics), S3 pre-signed URLs
+Real-time: Socket.IO, WebSockets
+Integrations: BLE (ble-plx), HealthKit, Health Connect, Google Fit, Vision Camera, Google Maps, Stripe and Stripe Connect, IAP (StoreKit / Play Billing), Notifee, Lottie
+Build and quality: react-native-config, dev/staging/prod, APK/AAB, release signing, ProGuard, Jest
+Desktop and AI: Electron, Claude API / Claude Code, Ollama, Prompt Engineering, AI-assisted coding, debugging, documentation and test generation
+
+Education: B.E. in Computer Science, Silver Oak College of Engineering & Technology (GTU), 2019. HSC 2015. SSC 2013.
+Ethical Hacking course (EC-Council), Bascom Bridge Education
+Python workshop and college tech events
+Languages: English, Hindi, Gujarati
+Earlier projects: Product Recommendation System (Python/Django, NumPy). Number Plate Detection (YOLO, TensorFlow, RNN/CNN, OpenCV). Sports Club Management (PHP/MySQL, Design Engineering project).
+
+Project react-native-background-keepalive (TypeScript, Kotlin, Swift, Android, iOS, Aug 2026). MIT-licensed React Native library for always-on background execution. Available on: npm, GitHub.
+Created and published an npm package that keeps any JS task (API sync, sockets, timers, GPS) running in the background and after app kill or reboot, within OS limits.
+Designed a mode-based API (data / location / custom) mapping to Android foreground-service types and iOS keep-alive, with defineTask, start/stop, resumeIfNeeded and events.
+Built the native layers: Kotlin foreground service, AlarmManager kill-restart, BootReceiver and Headless JS; Swift significant-location-change relaunch and BGTaskScheduler.
+
+Project STC Guard (React Native 0.86, TypeScript, Socket.IO, FCM, Background GPS, Swift/Kotlin, Mar 2026 to present). Real-time guard response app paired with STC Customer. Available on: App Store, Google Play.
+Built the app end to end with React Native 0.86 (New Architecture), React 19 and TypeScript, and shipped it to the App Store and Play Store, including getting it through Apple review.
+Built always-on background location tracking that keeps running in the background, on a locked screen, after the process is killed and after a reboot, using an Android foreground service, BootReceiver and headless JS task, and iOS significant-location-change monitoring in Swift; location streams as real-time Socket.IO events.
+Implemented real-time alert handling over token-authenticated WebSockets: Red/Amber alert assignment, accept/ignore/complete/cancel flows, lead and support guard roles, live online/offline status and push/socket sync.
+Added a live map (react-native-maps + Google Maps) showing guards attending an alert, with animated, role-coloured markers.
+Integrated FCM + Notifee for foreground/background/killed-state notifications, deep links and app-icon badge counts.
+Built the complete auth flow (login, OTP, forgot/set/change password with OS autofill), profile and government-ID upload via S3 pre-signed URLs with HEIC conversion, and CMS screens.
+Structured Redux Toolkit + Redux-Saga by feature with central session-expiry handling, added Crashlytics (ErrorBoundary, breadcrumbs), and set up dev/staging/prod releases with patch-package fixes on RN 0.86.
+
+Project STC Customer (React Native 0.86, TypeScript, Socket.IO, Stripe, Google Maps). Customer app for requesting security guard response. Available on: App Store, Google Play.
+Built a neighbourhood security app covering onboarding, postcode coverage, subscriptions, live alerts and profiles.
+Implemented OTP auth, availability/waitlist flows and Stripe subscriptions with plan changes and cancellation.
+Developed Red emergency dispatch and Amber area-monitoring alerts with GPS, photo notes, address selection and Maps routing.
+Integrated Socket.IO for real-time alert status, guard location, ETA and post-response feedback.
+Added household members, multi-address CRUD, geocoding, FCM/Notifee notifications and deep links.
+
+Project WeighPlate (React Native 0.86, TypeScript, BLE, HealthKit, Health Connect, IAP, May 2025 to present). Smart nutrition tracking app paired with a Bluetooth smart plate. Available on: App Store, Google Play.
+Built a cross-platform nutrition app (70+ screens) that logs meals by weighing food in real time and combining the weight with a photo or barcode scan to calculate calories and macros.
+Wrote the BLE layer with react-native-ble-plx (scanning, connecting, service/characteristic discovery, disconnect handling) and decoded raw base64 packets into stable gram readings with validation and debounce thresholds.
+Built VisionCamera meal-photo and barcode scan flows: images are cropped, compressed and uploaded to S3 for nutrition APIs.
+Synced steps and active calories from Apple HealthKit and Android Health Connect into daily summaries and goals.
+Added in-app purchase subscriptions (StoreKit and Google Play Billing via react-native-iap) with free trials, restore purchases, transaction history and per-platform handling.
+Built a social feed (posts, stories, comments with @mentions, likes, follow/unfollow, saved posts, search, profiles) and a pre-order flow (cart, addresses, saved cards, payment, order tracking, ratings and reviews).
+Structured with Redux Toolkit, Redux-Saga, redux-injectors and React Navigation 7; added FCM + Notifee notifications and Google/OTP sign-in; owned releases and the upgrade to RN 0.86, React 19 and Reanimated 4, with Jest tests for core calorie logic.
+
+Project SubOne (React Native 0.84, TypeScript, Redux Toolkit, Redux-Saga, Firebase). Subscription, bill and payment tracker with an OTP inbox and MFA authenticator. Available on: App Store, Google Play.
+Built and shipped features in a production iOS/Android app with 60+ screens across 8 feature modules: subscriptions, billing, analytics, accounts, inbox/MFA, discover, workspaces and profile.
+Set up a modular state layer with Redux Toolkit + Redux-Saga, using redux-injectors to lazy-load each feature’s reducer and saga on screen mount, keeping the initial store small and features independent.
+Built an analytics dashboard (spending reports, upcoming payments, date-range filters) with Victory Native / Skia charts and multi-currency support.
+Built multi-workspace and team support: workspace switching, user invitations, permission-based UI, tags and per-workspace phone numbers.
+Added a built-in authenticator: QR scanning with Vision Camera, TOTP generation with Nitro modules, plus an SMS/email OTP inbox.
+Integrated Google Sign-In, OTP login/registration, FCM push, deep linking (Android intent filters + React Navigation linking) and in-app browser flows.
+Handled dev/staging/prod builds, release versioning and store builds, including the Xcode toolchain upgrade (iOS 15.1 target, C++17 fixes); built a shared themeable component library and App Store-compliant account deletion.
+
+Project Y.A.R.D (React Native 0.86, TypeScript, Redux-Saga, Stripe Connect, Firebase, Google Maps). Yard-service marketplace where the same user can post jobs and hire contractors, or find nearby work, send quotes and manage a crew.
+Developed a cross-platform app on the React Native New Architecture with 60+ screens across 17 feature modules, with a typed REST layer that handles errors centrally and shows field-level validation.
+Built the full job lifecycle: multi-step job posting with photo uploads, quotes and counter-quotes, booking, rescheduling, recurring plans, completion and issue reporting.
+Built a Measure Yard tool where users draw their yard on a satellite map and the app calculates the area from the drawn shape.
+Integrated Stripe: saved-card payments, Stripe Connect payouts for contractors, an earnings dashboard, invoices with PDF export and subscription plans.
+Added real-time chat with file/image attachments and message requests, plus deep-linked FCM/APNs push.
+Dev/staging/prod builds, ProGuard and HTTPS-only hardening, Jest tests, offline detection and error boundaries.
+
+Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.
+Built an Electron app with a standard-library Python engine that scans APK/IPA builds, source code (Node/TS, Python, Java/Kotlin, Go, PHP, React/Next/Vue/Angular/Svelte) and live websites on-device, with a hardened Electron shell (sandbox, CSP) and a CI mode with --fail-on gating.
+Wrote a 121-rule YAML rule engine mapped to OWASP MASVS and the OWASP Top 10 (injection, XSS, SSRF, JWT misuse, hardcoded secrets, open CORS/Firebase rules, missing headers and more), reporting file:line:column, a risk score and an A–F grade.
+Wrote custom parsers for binary Android manifests, DEX tables, resources.arsc, iOS Info.plist/entitlements and Mach-O, plus build-to-source tracing that maps secrets in compiled apps back to source lines using per-scan HMACs.
+Added AI fixes via Claude Code, the Claude API and Ollama with secret masking; fixes arrive as reviewable diffs with backup/undo and are verified by re-scan.
+Built Test Lab: AI-generated test cases from SOW documents, Figma or screenshots, and AI test runs on Android emulators/devices and iOS Simulator that are saved as self-healing replay scripts to cut token use.
+
+Project Time Tracker (Electron, Node.js, Windows, macOS, Linux). Desktop time tracking for employees.
+Built a desktop time-tracking app in Electron that records work sessions with start/stop timers for employees.
+Captured periodic screenshots and mouse and keyboard activity during tracked time to measure productivity.
+
+Project StopIT (React Native 0.82, Redux, Firebase, Google Maps, Device Management). Parent and Child apps for screen-time control and supervision.
+Developed Parent and Child apps for device management, app restrictions, screen-time control, supervision and secure communication.
+Implemented Android Device Admin, Accessibility Service, Usage Stats and Kiosk/Lock Task Mode.
+Worked with iOS FamilyControls, ManagedSettings, MDM and device supervision for device-level restrictions.
+Implemented device enrollment, push notifications, authentication, APIs, real-time device status, background services and store-compliance workflows.
+
+Project Medicar (React Native, iOS, Android). Car maintenance and service app for vehicle owners and fleets. Available on: Project page, App Store, Google Play.
+Developed a “digital glove box” app for service history, insurance, warranties, rego reminders and invoices.
+Built service booking, mechanic chat, in-app payments, a provider directory, reminders and vehicle-history sharing.
+
+Project Freight Application (React Native 0.64, Redux, Firebase, Google Maps, Live Tracking). Bookings, quotes and live tracking for freight.
+Customer, Manager and Driver apps for bookings, quotes, branch/driver assignment, offline payment and live tracking.
+
+Project MasRapido (React Native 0.64, Redux, Firebase, Google Maps, Payments). Delivery and handyman services.
+Customer and driver apps for delivery and handyman services with wallet/card/bank payments, live tracking, WhatsApp chat, document verification and digital signatures.
+
+Project Irpini (React Native 0.64, Redux, Firebase, Google Maps). Official IrpiniApp of Irpiniambiente, Italy. Available on: Project page, App Store, Google Play.
+Waste-management app: scheduling, vehicle booking, reminders, municipal news, map tracking, role-based access.
+
+Project Squash (React Native 0.64, Redux, Firebase, Google Maps). Find a club, a court and a player.
+Sports app to find nearby clubs, book courts and connect with players.

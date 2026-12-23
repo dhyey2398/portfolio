@@ -1,0 +1,1 @@
+{ "name": "portfolio-assistant", "private": true, "type": "module", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20" }, "dependencies": { "@anthropic-ai/sdk": "^1.25.0" } }

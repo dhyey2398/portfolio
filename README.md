@@ -4,7 +4,7 @@
 
 ## Put it online
 
-Without live AI: upload `index.html`, `style.css`, `app.js`, `data.js`, `patch.js`, `resume.pdf` and `img/` to your web hosting. On GitHub Pages it works as it is. Patch still answers his prepared questions.
+Without live AI: upload `index.html`, `style.css`, `app.js`, `data.js`, `patch.js`, `resume.pdf`, the icon files (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`) and `img/` to your web hosting. On GitHub Pages it works as it is. Patch still answers his prepared questions.
 
 With live AI: run it on Node.js 20 or newer.
 

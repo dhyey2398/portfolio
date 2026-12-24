@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const PAGES = new Set(['index.html', 'style.css', 'app.js', 'data.js', 'patch.js', 'resume.pdf', 'site/index.html']); // only these files and img/ are public
+const PAGES = new Set(['index.html', 'style.css', 'app.js', 'data.js', 'patch.js', 'resume.pdf', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'site/index.html']); // only these files and img/ are public
 const PORT = Number(process.env.PORT) || 3000;
 const MODEL = process.env.ASSISTANT_MODEL || 'claude-opus-5-6';
 const NAME = process.env.ASSISTANT_NAME || 'Patch';

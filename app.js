@@ -4,20 +4,13 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const links = (p) => p.links.map(([n, u]) => `<a class="btn" href="${u}">${n}</a>`).join('');
 
 /* ---------- home ---------- */
-const TOP = [
-  { id: 'stc-guard', name: 'STC Guard and STC Customer', tag: 'Mobile apps', line: 'Two apps that bring a security guard to your door, live on the map.', art: '<img class="a" src="img/stc2.jpg" alt=""><img class="b" src="img/stc.jpg" alt="">' },
-  { id: 'weighplate', tag: 'App and smart device', line: 'Weigh your food on a Bluetooth plate and see the calories.', art: '<img class="m" src="img/weigh.jpg" alt=""><svg viewBox="0 0 240 240"><ellipse cx="120" cy="222" rx="96" ry="12" fill="#02040a" opacity=".5"/><circle cx="120" cy="116" r="104" fill="#dfe8fa"/><circle cx="120" cy="112" r="104" fill="#fff"/><circle cx="120" cy="112" r="74" fill="#eef3fd" stroke="#cdd9f0" stroke-width="3"/><path d="M74 118c22 32 72 30 92-12 3-7-6-11-10-5-16 24-48 28-70 9-7-5-16 1-12 8z" fill="#ffd84a"/><path d="M74 118c22 32 72 30 92-12-18 30-62 36-92 12z" fill="#e9b52c"/><text x="120" y="84" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="27" fill="#0a1430">118 g</text></svg>' },
-  { id: 'techshield', tag: 'Desktop and AI tool', line: 'A desktop app that finds security problems and helps fix them.', art: '<div class="win"><strong>A</strong><span>Phone apps checked</span><span>Websites checked</span><span>Source files checked</span><span>121 security rules</span><span>Fixes you can review and undo</span></div>' },
-  { id: 'irpini', tag: 'Mobile app', line: 'The official waste collection app of Irpiniambiente in Italy.', art: '<img class="a" src="img/irp.jpg" alt=""><img class="b" src="img/irp2.jpg" alt="">' }];
-$('show').innerHTML = TOP.map((x) => `<a href="#${x.id}"><div class="stage" aria-hidden="true">${x.art}</div><div class="cap"><em>${x.tag}</em><b>${x.name || PROJECTS.find((y) => y.id === x.id).name}</b><span>${x.line}</span></div></a>`).join('');
-$('live-apps').innerHTML = PROJECTS.filter((p) => p.kind === 'live').map((p) => `<a href="#${p.id}">${p.name}</a>`).join('');
-$('jobs').innerHTML = [...ME.jobs, ['Silver Oak College (GTU)', 'B.E. in Computer Science', '2019']].map((j) => `<li><b>${j[1]}</b><span>${j[0]}</span><span>${j[2]}</span></li>`).join('');
-$('sk').innerHTML = ['React Native', 'TypeScript', 'React', 'Swift', 'Kotlin', 'Redux Toolkit', 'Redux-Saga', 'Firebase', 'Socket.IO', 'Bluetooth', 'Google Maps', 'Stripe', 'In-app purchases', 'Node.js', 'Python', 'Electron', 'Claude API'].map((x) => `<li>${x}</li>`).join('');
-$('ai').innerHTML = ME.ai.map((x) => `<li>${x}</li>`).join('');
-$('earlier').textContent = ME.earlier;
-
-/* ---------- projects page ---------- */
+/* line drawings, one for each project */
 const ART = {
+  'stc-guard': '<path class="f" d="M160 14l62 22v44c0 44-28 76-62 94-34-18-62-50-62-94V36z"/><circle cx="160" cy="74" r="19"/><path d="M126 130c4-20 17-30 34-30s30 10 34 30M141 66c10-8 28-8 38 0"/><path d="M76 66a60 60 0 0 0 0 64M244 66a60 60 0 0 1 0 64M54 52a86 86 0 0 0 0 92M266 52a86 86 0 0 1 0 92"/>',
+  'stc-customer': '<path class="f" d="M46 92l66-54 66 54v80H46z"/><path d="M34 102l78-64 78 64M94 172v-42h36v42"/><rect class="f" x="198" y="20" width="84" height="156" rx="17"/><path d="M226 34h28"/><circle cx="240" cy="92" r="25"/><path d="M240 78v16M240 104v1M216 138h48M216 154h30"/>',
+  weighplate: '<ellipse class="f" cx="116" cy="112" rx="78" ry="60"/><ellipse cx="116" cy="108" rx="52" ry="38"/><path d="M88 108c12 18 42 18 56-6M60 180h112"/><rect class="f" x="216" y="22" width="76" height="146" rx="16"/><path d="M242 36h24M232 126h44M232 142h28"/><circle cx="254" cy="80" r="21"/><path d="M254 59a21 21 0 0 1 21 21M190 52a26 26 0 0 0-16-12M198 36a46 46 0 0 0-24-16"/>',
+  masrapido: '<path class="f" d="M70 40h70v58H70z"/><path d="M95 40v20h20V40"/><path class="f" d="M62 98h92l16 34H84a34 34 0 0 0-34-8z"/><path d="M170 132h34L190 48h26M190 62h34"/><circle class="f" cx="82" cy="150" r="22"/><circle class="f" cx="224" cy="150" r="22"/><path d="M204 132l20 18M30 66h24M22 84h32M34 102h16"/>',
+  irpini: '<path class="f" d="M66 60h92l-10 116H76z"/><path d="M54 60h116M94 60V44h36v16M94 82l4 72M130 82l-4 72M112 82v72"/><rect class="f" x="190" y="44" width="88" height="84" rx="12"/><path d="M190 70h88M212 34v20M256 34v20M216 98l12 12 24-26"/><path class="f" d="M206 176c0-24 16-36 42-34 0 24-16 36-42 34zM206 176l24-20"/>',
   keepalive: '<rect class="f" x="112" y="12" width="96" height="166" rx="18"/><path d="M144 26h32M196 95a36 36 0 1 1-12-27M186 52v18h-18"/><path d="M148 95l9 9 17-19"/><path d="M84 66a44 44 0 0 0 0 58M236 66a44 44 0 0 1 0 58M62 50a70 70 0 0 0 0 90M258 50a70 70 0 0 1 0 90"/>',
   subone: '<rect class="f" x="54" y="46" width="152" height="98" rx="14"/><path d="M54 74h152M72 118h38M72 104h22"/><circle class="f" cx="226" cy="122" r="42"/><path d="M226 98v24l16 11"/><path d="M196 36l14-12 14 12M210 24v32"/>',
   yard: '<path class="f" d="M50 152l44-66h132l44 66z"/><circle cx="50" cy="152" r="7"/><circle cx="94" cy="86" r="7"/><circle cx="226" cy="86" r="7"/><circle cx="270" cy="152" r="7"/><path class="f" d="M128 86V54l32-26 32 26v32z"/><path d="M150 86V66h20v20M50 172h220M50 166v12M270 166v12"/>',
@@ -27,7 +20,27 @@ const ART = {
   medicar: '<path class="f" d="M46 138v-32l26-10 28-40h92l38 40 42 12v30z"/><path d="M112 96l18-28h22v28zM166 96V68h20l26 28z"/><circle class="f" cx="98" cy="138" r="20"/><circle class="f" cx="222" cy="138" r="20"/><path d="M256 34v28M242 48h28"/>',
   freight: '<path class="f" d="M40 46h140v90H40z"/><path class="f" d="M180 76h46l34 32v28h-80z"/><path d="M200 90h22l18 18h-40zM64 70h50M64 88h30"/><circle class="f" cx="84" cy="140" r="18"/><circle class="f" cx="222" cy="140" r="18"/>',
   squash: '<ellipse class="f" cx="136" cy="72" rx="46" ry="56" transform="rotate(-35 136 72)"/><path d="M104 46l62 54M124 26l58 50M92 78l46-56M116 104l54-62M170 116l52 62"/><circle class="f" cx="236" cy="62" r="17"/><path d="M258 38l10-10M264 58h14"/>' };
-$('cases').innerHTML = PROJECTS.map((p) => `<article class="case" id="${p.id}" data-kind="${p.kind}" style="--app:${p.color}"><div class="in"><div class="txt"><h3 tabindex="-1">${p.name}</h3><p class="line">${p.line}</p><p class="meta">${p.stack}${p.date ? `<br>${p.date}` : ''}</p>${p.links.length ? `<div class="row">${links(p)}</div>` : ''}<ul class="pts">${p.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>${p.img ? `<img class="shot" src="img/${p.img}.jpg" alt="${p.alt}">` : `<div class="pic card"><svg viewBox="0 0 320 190" aria-hidden="true">${ART[p.id]}</svg></div>`}</div></article>`).join('');
+const ill = (id) => `<svg viewBox="0 0 320 190" aria-hidden="true">${ART[id]}</svg>`;
+const TOP = [
+  { id: 'techshield', tag: 'My own product', line: 'A desktop app that finds security problems in apps, code and websites, and helps fix them.' },
+  { id: 'stc-guard', name: 'STC Guard and STC Customer', tag: 'Mobile apps', line: 'Two apps that bring a security guard to your door, live on the map.' },
+  { id: 'weighplate', tag: 'App and smart device', line: 'Weigh your food on a Bluetooth plate and see the calories.' },
+  { id: 'irpini', tag: 'Mobile app', line: 'The official waste collection app of Irpiniambiente in Italy.' }];
+$('show').innerHTML = TOP.map((x) => `<a href="#${x.id}"><div class="stage">${ill(x.id)}</div><div class="cap"><em>${x.tag}</em><b>${x.name || PROJECTS.find((y) => y.id === x.id).name}</b><span>${x.line}</span></div></a>`).join('');
+$('live-apps').innerHTML = PROJECTS.filter((p) => p.kind === 'live').map((p) => `<a href="#${p.id}">${p.name}</a>`).join('');
+$('jobs').innerHTML = [...ME.jobs, ['Silver Oak College (GTU)', 'B.E. in Computer Science', '2019']].map((j) => `<li><b>${j[1]}</b><span>${j[0]}</span><span>${j[2]}</span></li>`).join('');
+$('sk').innerHTML = ['React Native', 'TypeScript', 'React', 'Swift', 'Kotlin', 'Redux Toolkit', 'Redux-Saga', 'Firebase', 'Socket.IO', 'Bluetooth', 'Google Maps', 'Stripe', 'In-app purchases', 'Node.js', 'Python', 'Electron', 'Claude API'].map((x) => `<li>${x}</li>`).join('');
+$('ai').innerHTML = ME.ai.map((x) => `<li>${x}</li>`).join('');
+$('earlier').textContent = ME.earlier;
+
+/* ---------- projects page ---------- */
+/* TechShield in detail. Real screenshots appear on their own once they are listed in TECHSHIELD.shots (data.js). */
+const detail = (t) => `<div class="in detail"><div class="mid"><h3>${t.title}</h3><p>${t.intro}</p></div>
+${t.shots.length ? `<div class="shots">${t.shots.map((s) => `<figure><img src="img/${s.file}" alt="${s.text}" loading="lazy"><figcaption>${s.text}</figcaption></figure>`).join('')}</div>` : ''}
+<h4>What it checks</h4><ul class="three">${t.checks.map((c) => `<li class="card"><svg viewBox="0 0 320 190" aria-hidden="true">${c.art}</svg><b>${c.name}</b><p>${c.text}</p></li>`).join('')}</ul>
+<h4>How it works</h4><ol class="three four">${t.steps.map((c, i) => `<li class="card step"><i>${i + 1}</i><b>${c[0]}</b><p>${c[1]}</p></li>`).join('')}</ol>
+<h4>More than a scanner</h4><ul class="three two">${t.more.map((c) => `<li class="card"><svg viewBox="0 0 320 190" aria-hidden="true">${c.art}</svg><b>${c.name}</b><p>${c.text}</p></li>`).join('')}</ul></div>`;
+$('cases').innerHTML = PROJECTS.map((p) => `<article class="case" id="${p.id}" data-kind="${p.kind}" style="--app:${p.color}"><div class="in"><div class="txt"><h3 tabindex="-1">${p.name}</h3><p class="line">${p.line}</p><p class="meta">${p.stack}${p.date ? `<br>${p.date}` : ''}</p>${p.links.length ? `<div class="row">${links(p)}</div>` : ''}<ul class="pts">${p.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div class="pic card">${ill(p.id)}</div></div>${p.id === 'techshield' ? detail(TECHSHIELD) : ''}</article>`).join('');
 const SHOW = [['all', 'All'], ['live', 'In the stores'], ['desktop', 'Desktop and AI']];
 $('filter').innerHTML = SHOW.map(([k, n]) => `<button data-f="${k}">${n}</button>`).join('');
 const filter = (k) => { let n = 0; PROJECTS.forEach((p) => { const on = k === 'all' || p.kind === k; $(p.id).hidden = !on; n += on; }); all('button', $('filter')).forEach((b) => b.setAttribute('aria-pressed', b.dataset.f === k)); $('count').textContent = k === 'all' ? `${n - 1} projects and 1 npm library` : `${n} projects`; };
@@ -98,9 +111,9 @@ if (!still.matches) {
   const ease = 'cubic-bezier(.2,.8,.2,1)';
   const count = (b) => { const [, n, plus] = b.textContent.match(/(\d+)(.*)/); if (n < 2) return; const t0 = performance.now(), run = (t) => { const k = Math.min(1, Math.max(0, t - t0) / 1300); b.textContent = Math.round(n * (1 - (1 - k) ** 3)) + plus; if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); };
   const draw = (l, k) => { l.setAttribute('pathLength', 1); l.animate([{ strokeDasharray: '1 1', strokeDashoffset: 1 }, { strokeDasharray: '1 1', strokeDashoffset: 0 }], { duration: 1500, delay: 250 + k * 70, easing: 'ease-in-out', fill: 'backwards' }); };
-  const seen = new IntersectionObserver((list) => { let i = 0; for (const { target: e, isIntersecting: on } of list) { if (!on) continue; seen.unobserve(e); e.classList.remove('rv'); const side = e.matches('.shot, .pic') ? '40px 0' : '0 36px';
-    e.animate([{ opacity: 0, translate: side }, { opacity: 1, translate: '0 0' }], { duration: 750, delay: Math.min(i++, 6) * 90, easing: ease, fill: 'backwards' }); if (e.matches('.three .card, .pic')) all('svg *', e).forEach(draw); if (e.matches('.nums')) all('b', e).forEach(count); } }, { rootMargin: '0px 0px -8% 0px' });
-  all('.mid, .show a, .three .card, .nums, .call, .cert, .who, .facts>.card, .faq details, .cta, .case .txt, .case .shot, .case .pic, footer strong').forEach((e) => { e.classList.add('rv'); seen.observe(e); });
+  const seen = new IntersectionObserver((list) => { let i = 0; for (const { target: e, isIntersecting: on } of list) { if (!on) continue; seen.unobserve(e); e.classList.remove('rv'); const side = e.matches('.pic') ? '40px 0' : '0 36px';
+    e.animate([{ opacity: 0, translate: side }, { opacity: 1, translate: '0 0' }], { duration: 750, delay: Math.min(i++, 6) * 90, easing: ease, fill: 'backwards' }); if (e.matches('.three .card, .pic, .show a')) all('svg *', e).forEach(draw); if (e.matches('.nums')) all('b', e).forEach(count); } }, { rootMargin: '0px 0px -8% 0px' });
+  all('.mid, .show a, .three .card, .nums, .call, .cert, .who, .facts>.card, .faq details, .cta, .case .txt, .case .pic, .shots figure, footer strong').forEach((e) => { e.classList.add('rv'); seen.observe(e); });
   all('.chip b').forEach(count);
   all('.three .card, .facts>.card, .nums, .call, .cert').forEach((e) => { e.classList.add('lit'); e.addEventListener('pointermove', (v) => { const r = e.getBoundingClientRect(); e.style.setProperty('--x', `${v.clientX - r.x}px`); e.style.setProperty('--y', `${v.clientY - r.y}px`); }); });
   const word = $('word'), WORDS = ['mobile apps.', 'AI tools.', 'desktop apps.']; let w = 0;

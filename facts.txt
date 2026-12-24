@@ -79,6 +79,7 @@ Integrated Stripe: saved-card payments, Stripe Connect payouts for contractors, 
 Added real-time chat with file/image attachments and message requests, plus deep-linked FCM/APNs push.
 Dev/staging/prod builds, ProGuard and HTTPS-only hardening, Jest tests, offline detection and error boundaries.
 
+TechShield is Dhyey's own product, shown in detail on the projects page.
 Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.
 Built an Electron app with a standard-library Python engine that scans APK/IPA builds, source code (Node/TS, Python, Java/Kotlin, Go, PHP, React/Next/Vue/Angular/Svelte) and live websites on-device, with a hardened Electron shell (sandbox, CSP) and a CI mode with --fail-on gating.
 Wrote a 121-rule YAML rule engine mapped to OWASP MASVS and the OWASP Top 10 (injection, XSS, SSRF, JWT misuse, hardcoded secrets, open CORS/Firebase rules, missing headers and more), reporting file:line:column, a risk score and an A–F grade.

@@ -79,12 +79,12 @@ Integrated Stripe: saved-card payments, Stripe Connect payouts for contractors, 
 Added real-time chat with file/image attachments and message requests, plus deep-linked FCM/APNs push.
 Dev/staging/prod builds, ProGuard and HTTPS-only hardening, Jest tests, offline detection and error boundaries.
 
-Project Crediks (React, JavaScript, Material UI, Redux, React Hook Form). Web app where businesses manage sales, purchases, expenses and bank accounts in one place.
-Worked on a business accounting web app that covers quotations, sales invoices, delivery challans, purchase orders, bills, returns, payments and expenses.
+Project Crediks (React, Material UI, Redux, React Hook Form, Node.js). Accounting software where businesses manage sales, purchases, expenses and bank accounts in one place.
+Worked on both the React frontend and the Node.js backend of accounting software that covers quotations, sales invoices, delivery challans, purchase orders, bills, returns, payments and expenses.
 Built customer and vendor ledgers that open with one click from the invoice, quotation, purchase order and bill lists.
 Built reusable vendor and product pickers with search and load-as-you-scroll, shared by purchase orders, bills, returns and expenses.
 Added company-based currency across the money screens, and separate document numbering for each company.
-Also worked on the backend, including bank statement upload from PDF and Excel and dashboards that show only the selected company.
+On the Node.js backend, worked on bank statement upload from PDF and Excel, and on dashboards that show only the selected company.
 
 TechShield is Dhyey's own product, shown in detail on the projects page.
 Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.

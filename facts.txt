@@ -86,7 +86,7 @@ Built reusable vendor and product pickers with search and load-as-you-scroll, sh
 Added company-based currency across the money screens, and separate document numbering for each company.
 On the Node.js backend, worked on bank statement upload from PDF and Excel, and on dashboards that show only the selected company.
 
-Project Vaghaar (Restaurant website). Website for Vaghaar, an Indian restaurant in the UK, with its own site for the Kenton branch in Harrow.
+Project Vaghaar (React.js, Redux, PHP). Website for Vaghaar, an Indian restaurant in the UK, with its own site for the Kenton branch in Harrow.
 Worked on the restaurant website and the separate site for the Kenton branch.
 The Kenton menu covers Gujarati, North Indian and Indo-Chinese food, along with drinks, desserts and farali (fasting) dishes.
 Checked all 246 items on the four printed Kenton menus against the website, and prepared a clear list of updates for the restaurant to approve.

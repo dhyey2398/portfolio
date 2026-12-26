@@ -45,7 +45,7 @@ window.PROJECTS = [
   { id: 'vaghaar', name: 'Vaghaar', stack: 'React.js, Redux, PHP', kind: 'web', color: '#f8c708',
     line: 'Website for Vaghaar, an Indian restaurant in the UK, with its own site for the Kenton branch in Harrow.', links: [['Visit website', 'https://vaghaar.co.uk/']],
     points: ['Worked on the restaurant website and the separate site for the Kenton branch.', 'The Kenton menu covers Gujarati, North Indian and Indo-Chinese food, along with drinks, desserts and farali (fasting) dishes.', 'Checked all 246 items on the four printed Kenton menus against the website, and prepared a clear list of updates for the restaurant to approve.'] },
-  { id: 'pradip', name: 'Pradip Sweets', stack: 'Frontend and backend', kind: 'web', color: '#ff8a5c',
+  { id: 'pradip', name: 'Pradip Sweets', stack: 'React.js, Redux, PHP', kind: 'web', color: '#ff8a5c',
     line: 'Fully dynamic website for Pradip Sweets, an Indian sweets and savouries shop on Kenton Road in Harrow, London.', links: [['Visit website', 'https://pradipsweets.co.uk/']],
     points: ['Worked on both the frontend and the backend of the website.', 'Made the website fully dynamic: everything on it can be changed from the backend.', 'The shop can update its website without changing any code.'] },
   { id: 'techshield', name: 'TechShield', stack: 'Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb', kind: 'desktop', color: '#4fd1c5',

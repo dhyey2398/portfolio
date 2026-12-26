@@ -90,7 +90,7 @@ Project Vaghaar (React.js, Redux, PHP). Website for Vaghaar, an Indian restauran
 Worked on the restaurant website and the separate site for the Kenton branch.
 The Kenton menu covers Gujarati, North Indian and Indo-Chinese food, along with drinks, desserts and farali (fasting) dishes.
 Checked all 246 items on the four printed Kenton menus against the website, and prepared a clear list of updates for the restaurant to approve.
-Links: Visit website https://vaghaar.co.uk/, Kenton branch https://kenton.vaghaar.co.uk/
+Link: https://vaghaar.co.uk/
 
 TechShield is Dhyey's own product, shown in detail on the projects page.
 Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.

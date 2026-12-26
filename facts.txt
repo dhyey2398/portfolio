@@ -86,6 +86,12 @@ Built reusable vendor and product pickers with search and load-as-you-scroll, sh
 Added company-based currency across the money screens, and separate document numbering for each company.
 On the Node.js backend, worked on bank statement upload from PDF and Excel, and on dashboards that show only the selected company.
 
+Project Vaghaar (Restaurant website). Website for Vaghaar, an Indian restaurant in the UK, with its own site for the Kenton branch in Harrow.
+Worked on the restaurant website and the separate site for the Kenton branch.
+The Kenton menu covers Gujarati, North Indian and Indo-Chinese food, along with drinks, desserts and farali (fasting) dishes.
+Checked all 246 items on the four printed Kenton menus against the website, and prepared a clear list of updates for the restaurant to approve.
+Links: Visit website https://vaghaar.co.uk/, Kenton branch https://kenton.vaghaar.co.uk/
+
 TechShield is Dhyey's own product, shown in detail on the projects page.
 Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.
 Built an Electron app with a standard-library Python engine that scans APK/IPA builds, source code (Node/TS, Python, Java/Kotlin, Go, PHP, React/Next/Vue/Angular/Svelte) and live websites on-device, with a hardened Electron shell (sandbox, CSP) and a CI mode with --fail-on gating.

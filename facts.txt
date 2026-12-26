@@ -92,6 +92,10 @@ The Kenton menu covers Gujarati, North Indian and Indo-Chinese food, along with 
 Checked all 246 items on the four printed Kenton menus against the website, and prepared a clear list of updates for the restaurant to approve.
 Link: https://vaghaar.co.uk/
 
+Project Pradip Sweets. Website for Pradip Sweets, an Indian sweets and savouries shop on Kenton Road in Harrow, London.
+Worked on the website for the shop and its range of Indian sweets and savouries.
+Link: https://pradipsweets.co.uk/
+
 TechShield is Dhyey's own product, shown in detail on the projects page.
 Project TechShield (Electron, Node.js, Python, Claude API / Claude Code, Ollama, adb / idb). Local desktop security scanner and AI-assisted test platform for mobile builds, source code and live websites.
 Built an Electron app with a standard-library Python engine that scans APK/IPA builds, source code (Node/TS, Python, Java/Kotlin, Go, PHP, React/Next/Vue/Angular/Svelte) and live websites on-device, with a hardened Electron shell (sandbox, CSP) and a CI mode with --fail-on gating.
